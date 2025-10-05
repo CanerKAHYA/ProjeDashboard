@@ -1,0 +1,136 @@
+Proje Konusu: Şirket Yönetim ve Analiz Platformu
+
+
+---
+
+Proje Amacı:
+
+Şirket sahipleri ve yöneticilerinin üretim, satış, stok ve performans verilerini tek bir dijital ortamda izleyebilmesini, analiz edebilmesini ve yönetebilmesini sağlamak.
+Bu platform, yöneticilere anlık veriler ve görsel analizler sunarak şirketin genel performansını takip etmeyi, karar süreçlerini hızlandırmayı ve iş verimliliğini artırmayı amaçlar.
+
+
+---
+
+Proje Özellikleri:
+
+Kullanıcı Rolleri:
+
+Yönetici Kullanıcılar:
+Şirketin tüm verilerine erişim sağlayabilen, üretim ve satış istatistiklerini inceleyebilen, verileri düzenleyebilen ve rapor alabilen kullanıcılar.
+
+Çalışan Kullanıcılar:
+Günlük üretim, satış veya görev bilgilerini sisteme girebilen ve kendi yetkileri dahilinde verileri görüntüleyebilen kullanıcılar.
+
+
+
+---
+
+Üyelik ve Giriş:
+
+Kullanıcılar, yöneticiler tarafından oluşturulan veya kendi başlarına kaydoldukları hesaplarla sisteme giriş yapabilirler.
+
+Giriş işlemi, kullanıcı adı ve parola ile güvenli bir şekilde gerçekleştirilir.
+
+Her kullanıcı rolüne göre yetkilendirme yapılır; çalışanlar yalnızca kendi yetki alanlarındaki verilere erişebilir.
+
+
+
+---
+
+Şirket Verileri ve İçerik:
+
+Üretim ve Satış Verileri:
+Şirketin üretim veya satış verileri günlük, haftalık ve aylık olarak takip edilebilir.
+Yönetici bu verileri grafikler ve raporlar aracılığıyla analiz edebilir.
+
+Stok Takibi:
+Ürün, parça veya malzeme stok durumu sistem üzerinden izlenebilir ve gerektiğinde güncellenebilir.
+
+Performans Analizi:
+Çalışan ve üretim performansları istatistiksel olarak değerlendirilebilir.
+
+Raporlama:
+Yönetici panelinden, üretim veya satış sonuçlarına ilişkin otomatik raporlar oluşturulabilir.
+
+
+
+---
+
+Bilgilendirme ve Kaynaklar:
+
+Şirket içi üretim süreçleri, stok yönetimi ve performans kriterleri hakkında yöneticilere bilgilendirme sağlanabilir.
+
+Yönetici panelinde önemli uyarılar, hedef durumları ve performans göstergeleri yer alabilir.
+
+
+
+---
+
+Yazılımsal Özellikler:
+
+Web Tabanlı Uygulama:
+
+ASP.NET Core kullanılarak geliştirilen web tabanlı bir yönetim panelidir.
+
+MVC (Model-View-Controller) tasarım deseni kullanılarak modüler ve sürdürülebilir bir yapı oluşturulmuştur.
+
+
+
+---
+
+Veritabanı ve Veri Yönetimi:
+
+SQL Server veritabanı kullanılarak üretim, satış, stok ve kullanıcı bilgileri güvenli bir şekilde saklanır.
+
+Entity Framework Core kullanılarak veritabanı işlemleri gerçekleştirilir.
+
+
+
+---
+
+Kullanıcı Yönetimi ve Yetkilendirme:
+
+ASP.NET Core Identity altyapısı kullanılarak kullanıcı kaydı, giriş ve rol bazlı yetkilendirme sağlanır.
+
+Yönetici, çalışan hesaplarını yönetebilir ve kullanıcı rollerini düzenleyebilir.
+
+
+
+---
+
+Arayüz Tasarımı ve Kullanılabilirlik:
+
+Kullanıcı dostu, modern ve kurumsal bir tasarım oluşturulmuştur.
+
+Arayüz koyu gri ve mavi tonlarda tasarlanmış olup, mobil cihazlara uyumludur.
+
+HTML, CSS, JavaScript ve Chart.js teknolojileri kullanılarak geliştirilmiştir.
+
+
+
+---
+
+Veri Görselleştirme:
+
+Üretim, satış ve performans verileri dinamik grafiklerle görselleştirilir.
+
+Kullanıcılar, günlük, haftalık veya aylık verilere göre grafik türünü değiştirebilir.
+
+Chart.js kütüphanesiyle interaktif ve anlaşılır veri sunumu sağlanmıştır.
+
+
+
+---
+
+Şirket Sahibine Sağladığı Faydalar:
+
+Üretim ve stok süreçlerinin anlık takibi
+
+Departman bazlı performans değerlendirmesi
+
+Görsel analizlerle kolay karar alma
+
+Verimlilik artışı ve zaman tasarrufu
+
+Tüm verilerin tek merkezden yönetimi
+
